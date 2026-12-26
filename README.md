@@ -15,7 +15,7 @@ AI has a little involvement of staff/employee laid off in Gaming/Social Media (5
 
 In conclusion, AI has a big influence on total employee laid off (in total, higher than 20%, which is a very high number in company laid off reasoning). However, some field that has a little related to tech development work, like delivery and music streaming, has only a little influence of AI related laid off. 
 
-Interestingly, the gaming field show a constrasting result between the game developer company and the gaming social media. While the game developer recorded 0% laid off due to AI, the gaming community/social media only recorded 5%.
+Interestingly, the gaming field show a constrasting result between the game developer company and the gaming social media. While the game developer recorded 50% laid off due to AI, the gaming community/social media only recorded 5%.
 
 
 ### The effect of AI in industry departments
